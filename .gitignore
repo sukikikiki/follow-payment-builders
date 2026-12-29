@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.log
+# Built locally on each run
+feed-*.json
+# Pasted Grok results stay private
+inbox/*
+!inbox/GROK-PROMPT.md

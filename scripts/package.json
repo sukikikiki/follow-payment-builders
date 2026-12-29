@@ -1,0 +1,13 @@
+{
+  "name": "follow-payment-builders-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Feed generation and digest preparation for the Follow Payment Builders skill",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "generate-feed": "node generate-feed.js",
+    "import-x": "node import-x.js",
+    "prepare-digest": "node prepare-digest.js"
+  }
+}

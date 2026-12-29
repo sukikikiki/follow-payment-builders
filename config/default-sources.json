@@ -1,0 +1,111 @@
+{
+  "focus": "Agentic payments and stablecoins: how AI agents pay, programmable money, stablecoin rails, and the protocols connecting them.",
+  "lookbackHours": {
+    "podcasts": 336,
+    "blogs": 72,
+    "repos": 168,
+    "x": 48
+  },
+  "podcasts": [
+    {
+      "name": "Tokenized",
+      "hosts": "Simon Taylor (Brainfood) and Cuy Sheffield (Visa)",
+      "rssUrl": "https://feeds.simplecast.com/aP3WKDn4"
+    },
+    {
+      "name": "Stable Takes",
+      "hosts": "Simon Taylor and Dan Romero (Tempo)",
+      "rssUrl": "https://api.riverside.com/hosting/sRv2JYvY.rss"
+    },
+    {
+      "name": "Money Code: Next",
+      "hosts": "Dante Reminick, Bam Azizi (Mesh) and Justin Friedman (Stablecon)",
+      "rssUrl": "https://rss.buzzsprout.com/2599294.rss"
+    },
+    {
+      "name": "Cheeky Pint",
+      "hosts": "John Collison (Stripe)",
+      "rssUrl": "https://feeds.transistor.fm/cheeky-pint-with-john-collison",
+      "relevanceFilter": true
+    },
+    {
+      "name": "Complex Systems",
+      "hosts": "Patrick McKenzie (patio11)",
+      "rssUrl": "https://feeds.transistor.fm/complex-systems-with-patrick-mckenzie-patio11",
+      "relevanceFilter": true
+    }
+  ],
+  "blogs": [
+    { "name": "Stripe Blog", "type": "rss", "feedUrl": "https://stripe.com/blog/feed.rss" },
+    { "name": "Stripe Dev Blog", "type": "rss", "feedUrl": "https://stripe.dev/blog/feed" },
+    { "name": "Tempo Blog", "type": "rss", "feedUrl": "https://tempo.com/rss.xml", "excludeUrlPattern": "/learn/" },
+    { "name": "MPP Blog", "type": "rss", "feedUrl": "https://mpp.dev/rss.xml" },
+    { "name": "x402 Foundation", "type": "rss", "feedUrl": "https://x402.org/feed/" },
+    {
+      "name": "Circle Blog",
+      "type": "scrape",
+      "indexUrl": "https://www.circle.com/blog",
+      "articlePathPrefix": "/blog/",
+      "baseUrl": "https://www.circle.com"
+    },
+    { "name": "a16z Frontier", "type": "rss", "feedUrl": "https://a16zfrontier.com/feed.xml", "relevanceFilter": true },
+    { "name": "Brainfood", "type": "rss", "feedUrl": "https://rss.beehiiv.com/feeds/SVje5oZrSu.xml", "relevanceFilter": true }
+  ],
+  "repos": [
+    {
+      "name": "x402",
+      "repo": "x402-foundation/x402",
+      "what": "HTTP 402 payments for agents and APIs (x402 Foundation, Linux Foundation; created at Coinbase)"
+    },
+    {
+      "name": "Machine Payments Protocol (MPP)",
+      "repo": "tempoxyz/mpp-specs",
+      "what": "Machine-to-machine payments over HTTP, co-authored by Tempo and Stripe; IETF draft"
+    },
+    {
+      "name": "Agentic Commerce Protocol (ACP)",
+      "repo": "agentic-commerce-protocol/agentic-commerce-protocol",
+      "what": "Agent checkout with merchants, maintained by OpenAI and Stripe"
+    },
+    {
+      "name": "Universal Commerce Protocol (UCP)",
+      "repo": "Universal-Commerce-Protocol/ucp",
+      "what": "Google-led standard for agents to discover merchants and check out"
+    },
+    {
+      "name": "Agent Payments Protocol (AP2)",
+      "repo": "google-agentic-commerce/AP2",
+      "what": "Google's signed mandates proving what a user authorized an agent to buy"
+    }
+  ],
+  "x_accounts": [
+    { "name": "Patrick Collison", "handle": "patrickc", "role": "Stripe CEO" },
+    { "name": "John Collison", "handle": "collision", "role": "Stripe cofounder" },
+    { "name": "Will Gaybrick", "handle": "gaybrick", "role": "Stripe President, Technology & Business" },
+    { "name": "Jeff Weinstein", "handle": "jeff_weinstein", "role": "Product at Stripe" },
+    { "name": "Emily Sands", "handle": "emilygsands", "role": "Stripe Head of Data & AI" },
+    { "name": "Zach Abrams", "handle": "zcabrams", "role": "Open Standard CEO, Bridge cofounder" },
+    { "name": "Matt Huang", "handle": "matthuang", "role": "Paradigm and Tempo founder" },
+    { "name": "Georgios Konstantopoulos", "handle": "gakonst", "role": "Paradigm CTO, Tempo eng lead" },
+    { "name": "Liam Horne", "handle": "liamihorne", "role": "Building Tempo" },
+    { "name": "Dan Romero", "handle": "dwr", "role": "Working on Tempo" },
+    { "name": "Jevgenijs Kazanins", "handle": "jevgenijs", "role": "Tempo GTM, Popular Fintech writer" },
+    { "name": "Jeremy Allaire", "handle": "jerallaire", "role": "Circle cofounder and CEO" },
+    { "name": "Sean Neville", "handle": "psneville", "role": "Circle and Catena Labs cofounder" },
+    { "name": "David Marcus", "handle": "davidmarcus", "role": "Lightspark" },
+    { "name": "Cuy Sheffield", "handle": "cuysheffield", "role": "Head of Visa Crypto Labs" },
+    { "name": "Jesse Pollak", "handle": "jessepollak", "role": "Base" },
+    { "name": "Erik Reppel", "handle": "programmer", "role": "Creator of x402" },
+    { "name": "Kevin Leffew", "handle": "kleffew94", "role": "x402 coauthor" },
+    { "name": "Asta Li", "handle": "asta_li", "role": "Building Privy" },
+    { "name": "Lincoln Murr", "handle": "MurrLincoln", "role": "Supertake CEO, ex-Coinbase AI products" },
+    { "name": "Noah Levine", "handle": "nlevine19", "role": "a16z partner, ex-Visa" },
+    { "name": "Robbie Petersen", "handle": "robbiepetersen_", "role": "a16z investment partner" },
+    { "name": "Chuk", "handle": "chuk_xyz", "role": "Money Machines podcast, ex-Paxos" },
+    { "name": "Simon Taylor", "handle": "sytaylor", "role": "Brainfood" },
+    { "name": "Patrick McKenzie", "handle": "patio11", "role": "Stripe advisor, Bits about Money" },
+    { "name": "x402 Foundation", "handle": "x402", "role": "Official account" },
+    { "name": "Tempo", "handle": "tempo", "role": "Official account" },
+    { "name": "Coinbase Developer Platform", "handle": "CoinbaseDev", "role": "Official account" }
+  ]
+}
